@@ -1,0 +1,13 @@
+{
+    "name": "phonebridge-broker",
+    "version": "1.0.0",
+    "description": "MQTT broker with WebSocket support",
+    "main": "broker.js",
+    "scripts": {
+        "start": "node broker.js"
+    },
+    "dependencies": {
+        "aedes": "^0.51.0",
+        "ws": "^8.14.2"
+    }
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>SensoGuard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+</head>
+
+<body>
+  <header class="top-bar">
+    <h1>📡 SensoGuard</h1>
+    <span id="connection-status" class="badge disconnected">
+      DISCONNECTED
+    </span>
+  </header>
+
+  <main>
+    <div id="devices" class="device-grid"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
